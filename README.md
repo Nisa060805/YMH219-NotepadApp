@@ -1,8 +1,8 @@
 # YMH219 - Not Defteri Uygulaması (Dosya İşlemleri & Serileştirme)
 
 ## Öğrenci Bilgileri
-- **Ad Soyad:** Nisa Kırtepe
-- **Öğrenci Numarası:** (Buraya öğrenci numaranızı yazın)
+- **Ad Soyad:** Nisanur Kırtepe
+- **Öğrenci Numarası:** 250541079
 
 ## Proje Amacı ve Kısa Açıklama
 Nesne Tabanlı Programlama (YMH 219) dersi ek uygulaması kapsamında geliştirilen; kullanıcıların not ekleyebildiği, düzenleyebildiği, silebildiği, arama yapabildiği ve notlarını JSON formatında kalıcı olarak saklayıp `.txt` olarak dışa aktarabildiği Not Defteri uygulamasıdır.
